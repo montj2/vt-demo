@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+*.zip
+*.tar.gz
+*.jar
+*.exe
+eicar.txt
+clean_test_file.txt
+log4j_test.jar
+*_output.txt
